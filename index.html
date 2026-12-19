@@ -180,207 +180,185 @@ nav a:hover{color:#FFE4A5}
   .wrap{padding:38px 16px}
 }
 
-</style>
-</head>
-<body>
-<header>
- <div class="top">
-  <div class="brand"><img class="brand-logo" src="https://i.ibb.co/qYJ8Q8bS/50866.png" alt="AS Enterprises logo"><div><strong>AS ENTERPRISES</strong><small>BUILDING A BETTER TOMORROW</small></div></div>
-  <nav aria-label="Main navigation">
-   <a href="#" onclick="openProjects();return false">OUR PROJECTS</a><a href="#" onclick="openAbout();return false">ABOUT</a><a href="#" onclick="openContact();return false">CONTACT</a>
-  </nav>
- </div>
-</header>
-<main>
-<section class="hero" id="home"><div class="hero-inner">
- <div class="eyebrow">AS ENTERPRISES • RAILWAY PROJECTS & SERVICES</div>
- <h1>INDIAN RAILWAYS<br>PROJECTS & SERVICES</h1>
- <p>AS ENTERPRISES provides integrated project support for Indian Railways, including civil engineering, electrical works, signal & telecommunication, railway infrastructure, mechanical services, material supply, manpower and facility support.</p>
- <a class="cta" href="#departments">EXPLORE OUR SERVICES&nbsp; →</a>
-</div></section>
-<section class="wrap" id="departments">
- <div class="section-head"><div class="eyebrow">AS ENTERPRISES PROJECT PORTFOLIO</div><h2>Indian Railways Projects & Services</h2><p>Explore our departments and the range of services we provide.</p></div>
- <div class="grid" id="departmentGrid"></div>
-</section>
 
-
-</main>
-
-<footer class="site-footer">
- <div class="footer-inner">
-  <div class="footer-brand"><strong>AS ENTERPRISES</strong><small>ENGINEERING • PROJECTS • SERVICES</small></div>
-  <div class="footer-links">
-   <a href="#home">HOME</a>
-   <a href="#" onclick="openAbout();return false">ABOUT</a>
-   <a href="#" onclick="openProjects();return false">OUR PROJECTS</a>
-   <a href="#" onclick="openContact();return false">CONTACT</a>
-  </div>
-  <div class="footer-contact">
-   <a href="tel:+919711132161">☎ +91 97111 32161</a>
-   <a href="mailto:triseventech.pvt.ltd@gmail.com">✉ triseventech.pvt.ltd@gmail.com</a>
-   <a href="https://wa.me/919711132161" target="_blank" rel="noopener">WhatsApp Us</a>
-  </div>
- </div>
- <div class="copyright">© <span id="year"></span> AS ENTERPRISES. All rights reserved.</div>
-</footer>
-
-<div class="scrim" id="scrim" onclick="closeDrawer()"></div>
-<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawerTitle">
- <div class="drawer-head"><div><small>AS ENTERPRISES • DEPARTMENT DETAILS</small><h2 id="drawerTitle">Department</h2></div><button class="close" onclick="closeDrawer()" aria-label="Close department panel">×</button></div>
- <div class="drawer-content"><p class="drawer-intro" id="drawerIntro"></p><div class="work-grid" id="workGrid"></div></div>
-</aside>
-
-<div class="scrim" id="projectsScrim" onclick="closeProjects()"></div>
-<aside class="drawer" id="projectsDrawer" aria-hidden="true" aria-labelledby="projectsTitle">
- <div class="drawer-head"><div><small>AS ENTERPRISES • OUR WORK</small><h2 id="projectsTitle">Our Projects</h2></div><button class="close" onclick="closeProjects()" aria-label="Close projects panel">×</button></div>
- <div class="drawer-content"><p class="drawer-intro">Watch our project videos here. Videos play inside this website.</p><div class="video-grid" id="videoGrid"></div></div>
-</aside>
-<div class="scrim" id="contactScrim" onclick="closeContact()"></div>
-<aside class="drawer" id="contactDrawer" aria-hidden="true" aria-labelledby="contactTitle">
- <div class="drawer-head"><div><small>AS ENTERPRISES • GET IN TOUCH</small><h2 id="contactTitle">Contact Us</h2></div><button class="close" onclick="closeContact()" aria-label="Close contact panel">×</button></div>
- <div class="drawer-content">
-  <div class="contact-panel"><h3>AS ENTERPRISES</h3><p>For project enquiries, service requirements, material supply and business discussions, contact us.</p>
-   <p><strong>Email</strong><br><a href="mailto:triseventech.pvt.ltd@gmail.com">triseventech.pvt.ltd@gmail.com</a></p>
-   <p><strong>Phone</strong><br><a href="tel:+919711132161">+91 97111 32161</a></p>
-   <a class="contact-action" href="https://wa.me/919711132161" target="_blank" rel="noopener">WHATSAPP US →</a>
-  </div>
- </div>
-</aside>
-
-
-<button class="project-gallery-fab" id="projectGalleryFab" onclick="openImagePanel()" aria-label="Open project work images gallery">🖼️ PROJECT WORK IMAGES</button>
-<div class="scrim" id="imagesScrim" onclick="closeImagePanel()"></div>
-<aside class="drawer" id="imagesDrawer" aria-hidden="true" aria-labelledby="imagesTitle">
- <div class="drawer-head"><div><small>AS ENTERPRISES • GALLERY</small><h2 id="imagesTitle">Project Images</h2></div><button class="close" onclick="closeImagePanel()" aria-label="Close images panel">×</button></div>
- <div class="drawer-content"><p class="drawer-intro">AS ENTERPRISES — Project Work Images</p>
-  <div class="work-grid project-image-gallery">
-   <article class="work"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1200&q=88" alt="Railway tracks and railway infrastructure" loading="lazy"><div><h4>Railway Track & Infrastructure</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=88" alt="Railway bridge and mountain infrastructure" loading="lazy"><div><h4>Railway Bridge & Civil Works</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1501706362039-c6e13d8e7a2a?auto=format&fit=crop&w=1200&q=88" alt="Railway train at station" loading="lazy"><div><h4>Station & Train Operations</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&w=1200&q=88" alt="Railway station platform" loading="lazy"><div><h4>Railway Station Platform</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=88" alt="Railway signalling and track equipment" loading="lazy"><div><h4>Railway Signalling & Equipment</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=88" alt="Railway transport infrastructure" loading="lazy"><div><h4>Railway Transport Infrastructure</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1562708110-7b1d5f8e4d6b?auto=format&fit=crop&w=1200&q=88" alt="Railway line and overhead infrastructure" loading="lazy"><div><h4>Trackside Infrastructure</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=88" alt="Outdoor infrastructure and maintenance setting" loading="lazy"><div><h4>Railway Environment & Landscaping</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=88" alt="Engineering maintenance work" loading="lazy"><div><h4>Engineering & Maintenance</h4></div></article>
-   <article class="work"><img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=88" alt="Technical electrical engineering work" loading="lazy"><div><h4>Electrical & Technical Work</h4></div></article>
-  </div>
- </div>
-</aside>
-
-
-<div class="scrim" id="aboutScrim" onclick="closeAbout()"></div>
-<aside class="drawer" id="aboutDrawer" aria-hidden="true" aria-labelledby="aboutTitle">
- <div class="drawer-head"><div><small>AS ENTERPRISES • WHO WE ARE</small><h2 id="aboutTitle">About Us</h2></div><button class="close" onclick="closeAbout()" aria-label="Close about panel">×</button></div>
- <div class="drawer-content">
-  <div class="contact-panel">
-   <div class="eyebrow">ABOUT AS ENTERPRISES</div>
-   <h2>One Company. Multiple Capabilities.</h2>
-   <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=88" alt="Engineering and construction project" style="width:100%;height:240px;object-fit:cover;border-radius:10px">
-   <p>AS ENTERPRISES provides integrated services across civil engineering, electrical installations, railway infrastructure, signal and telecommunication, mechanical maintenance, material supply, manpower and facility support.</p>
-   <p>Our goal is to deliver dependable project execution, quality workmanship, timely coordination and practical solutions for institutional, commercial and infrastructure requirements.</p>
-   <div class="chips"><span>Civil & Engineering</span><span>Railway Works</span><span>Electrical Services</span><span>Material Supply</span><span>Technical Support</span><span>Manpower Services</span></div>
-  </div>
- </div>
-</aside>
-
-<script>
-// Each service has its own imageUrl. Replace only that URL to change that service's photo.
-const departments = [
- {name:"Engineering / Civil Work",short:"Construction, repair, painting and infrastructure maintenance.",img:"https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80",works:[{name:"Building Construction",imageUrl:"https://i.ibb.co/fdsG4YPV/file-000000002ef481faa1b7f7ac115e1889.jpg"},{name:"Building Painting",imageUrl:"https://i.ibb.co/RT7R9wpY/file-000000005400821184c1d23a1185e1ff.jpg"},{name:"Interior & Exterior Painting",imageUrl:"https://i.ibb.co/zhcHQYL/file-00000000cd2481fa871a0606510c7151-1.jpg"},{name:"Distemper & Putty Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Waterproofing",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Flooring & Tiles Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Plaster Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Platform Construction & Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Boundary Wall Construction",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Drainage & Sewerage Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Road Construction & Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Foot Over Bridge Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Roof Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Plumbing Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Railway Quarter Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Steel Structure Painting",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Bridge Construction & Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Gardening & Landscaping",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Civil Maintenance Work",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Electrical Work",short:"Electrical installations, lighting, power and maintenance.",img:"https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=900&q=80",works:[{name:"Electrical Wiring",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"LED Light Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Street Light Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"High Mast Light Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Electrical Panel Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Generator Supply & Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"UPS Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Air Conditioner Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Fan Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Solar Panel Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Earthing Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Electrical Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Lift & Escalator Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Cable Laying",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Transformer Installation & Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Electrical Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Fire Alarm & Electrical Safety Systems",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Signal & Telecommunication (S&T) Work",short:"CCTV, networking, fibre optic and railway communication systems.",img:"https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",works:[{name:"CCTV Camera Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"DVR / NVR Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"IP Camera Supply & Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"OFC Cable Laying",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"LAN Networking",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Wi-Fi Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Network Switch Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Server Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Telephone System Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"PA System Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Railway Signalling Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Electronic Interlocking",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Communication Equipment Installation",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Cable Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Passenger Information Display System",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Network Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Mechanical Work",short:"Railway coach, workshop, fabrication and equipment services.",img:"https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80",works:[{name:"Railway Coach Painting",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Coach Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Coach Washing",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Coach Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Mechanical Parts Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Welding Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Fabrication Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Machine Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Workshop Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Coach Interior Repair",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Mechanical Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Stores / Material Supply",short:"Supply of construction, electrical, IT, safety and office materials.",img:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80",works:[{name:"Paint Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Hardware Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Electrical Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"CCTV Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Computer Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Printer Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Furniture Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Cable Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Safety Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Tools & Machinery Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Stationery Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Plumbing Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Networking Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Construction Material Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Office Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Commercial Work",short:"Station commercial facilities, licensing and passenger services.",img:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",works:[{name:"Railway Station Parking",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Advertisement Hoarding",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Railway Station Stall",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Food & Catering Services",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Parcel Handling",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Commercial Space Licensing",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Pay & Use Toilet Licensing",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Railway Station Shop Licensing",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Medical / Hospital Work",short:"Hospital housekeeping, equipment, furniture and support services.",img:"https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80",works:[{name:"Hospital Housekeeping",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Medical Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Hospital Furniture Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Medical Consumables Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Ambulance Services",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Hospital Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Hospital Cleaning Services",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Manpower / Personnel Services",short:"Skilled, unskilled, technical and office personnel support.",img:"https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80",works:[{name:"Contract Manpower Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Data Entry Operator",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Office Assistant",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Computer Operator",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Office Support Staff",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Skilled Labour Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Unskilled Labour Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Technical Staff Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Maintenance Staff Supply",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Operating / Station Services",short:"Station operations, yard support, signage and passenger information.",img:"https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=80",works:[{name:"Station Operational Services",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Yard Maintenance Support",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Operational Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Station Signage Work",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Passenger Information Services",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Station Support Services",imageUrl:"https://ibb.co/nMPyJyhG"}]},
- {name:"Housekeeping / Environment / Security",short:"Cleaning, waste management, pest control and security services.",img:"https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80",works:[{name:"Railway Station Cleaning",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Garbage Collection",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Waste Management",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Gardening & Landscaping",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Pest Control",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Security Services",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Fire Safety Equipment Supply",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Fire Safety Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Railway Colony Cleaning",imageUrl:"https://ibb.co/nMPyJyhG"},{name:"Toilet Cleaning & Maintenance",imageUrl:"https://ibb.co/nMPyJyhG"}]}
-];
-const fallback="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80";
-const grid=document.getElementById("departmentGrid");
-departments.forEach((d,i)=>{
- const b=document.createElement("button");b.className="dept";b.type="button";
- b.innerHTML=`<img src="${d.img}" alt="${d.name}" onerror="this.src='${fallback}'"><div class="dept-body"><span class="dept-num">DEPARTMENT ${(i+1).toString().padStart(2,"0")}</span><h3>${d.name}</h3><p>${d.short}</p><span class="openhint">VIEW ALL SERVICES →</span></div>`;
- b.addEventListener("click",()=>openDrawer(i));grid.appendChild(b);
-});
-function openDrawer(index){
- const d=departments[index];document.getElementById("drawerTitle").textContent=d.name;
- document.getElementById("drawerIntro").textContent=d.short+" The following services are offered under this department:";
- const workGrid=document.getElementById("workGrid");workGrid.innerHTML="";
- d.works.forEach((work,j)=>{
-  const imageUrl = (work.imageUrl || "").trim();
-  const card=document.createElement("article");card.className="work";
-  card.innerHTML=`<img src="${imageUrl || fallback}" alt="${work.name}" loading="lazy"><div><h4>${j+1}. ${work.name}</h4><small>${d.name}</small></div>`;
-  const workImage = card.querySelector("img");
-  // Direct image URLs display normally. Share/page URLs (for example ibb.co links)
-  // are not image files, so show the site's image fallback instead of a broken image.
-  workImage.addEventListener("error", function(){
-   if (this.dataset.fallbackApplied === "true") return;
-   this.dataset.fallbackApplied = "true";
-   this.src = fallback;
-  });
-  workGrid.appendChild(card);
- });
- document.getElementById("drawer").classList.add("show");document.getElementById("scrim").classList.add("show");
- document.getElementById("drawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+/* Railway emblems flanking the main hero heading */
+.hero-title-row{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(16px,3vw,36px);
+  width:100%;
+  margin:14px auto 20px;
 }
-function closeDrawer(){document.getElementById("drawer").classList.remove("show");document.getElementById("scrim").classList.remove("show");document.getElementById("drawer").setAttribute("aria-hidden","true");document.body.style.overflow="";}
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeDrawer();closeProjects();closeContact();closeAbout();closeImagePanel()}});
-
-const projectVideos = [
- ["ny3doMWN8tc","Project Video 01"],
- ["dpaBOTRd2uM","Project Video 02"],
- ["pB4HjxuVbiw","Project Video 03"],
- ["AeZ7DgWFpMo","Project Video 04"],
- ["eWnX61e4OQg","Project Video 05"],
- ["TCAVpFUvbh8","Project Video 06"],
- ["vjqoRhsL1tw","Project Video 07"]
-];
-const videoGrid=document.getElementById("videoGrid");
-projectVideos.forEach(([id,label],i)=>{
- const card=document.createElement("article");card.className="video-card";
- card.innerHTML=`<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1" title="${label}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><div class="video-caption">${label}</div>`;
- videoGrid.appendChild(card);
-});
-function openProjects(){
- closeContact();document.getElementById("projectsDrawer").classList.add("show");document.getElementById("projectsScrim").classList.add("show");
- document.getElementById("projectsDrawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+.hero-title-row .railway-emblem{
+  display:block;
+  width:clamp(88px,13vw,148px);
+  height:clamp(88px,13vw,148px);
+  flex:0 0 auto;
+  object-fit:contain;
 }
-function closeProjects(){
- document.getElementById("projectsDrawer").classList.remove("show");document.getElementById("projectsScrim").classList.remove("show");
- document.getElementById("projectsDrawer").setAttribute("aria-hidden","true");document.body.style.overflow="";
+.hero-title-row h1{
+  flex:0 1 760px;
+  margin:0;
+  font-size:clamp(32px,5.2vw,54px);
 }
-function openContact(){
- closeProjects();document.getElementById("contactDrawer").classList.add("show");document.getElementById("contactScrim").classList.add("show");
- document.getElementById("contactDrawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
-}
-function closeContact(){
- document.getElementById("contactDrawer").classList.remove("show");document.getElementById("contactScrim").classList.remove("show");
- document.getElementById("contactDrawer").setAttribute("aria-hidden","true");document.body.style.overflow="";
+@media(max-width:560px){
+  .hero-title-row{gap:9px;margin:12px auto 17px}
+  .hero-title-row .railway-emblem{width:clamp(64px,18vw,88px);height:clamp(64px,18vw,88px)}
+  .hero-title-row h1{font-size:clamp(20px,5.7vw,34px);line-height:1.18;letter-spacing:-.5px}
 }
 
 
-function openAbout(){
- closeDrawer();closeProjects();closeContact();closeImagePanel();
- document.getElementById("aboutDrawer").classList.add("show");document.getElementById("aboutScrim").classList.add("show");
- document.getElementById("aboutDrawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
-}
-function closeAbout(){
- document.getElementById("aboutDrawer").classList.remove("show");document.getElementById("aboutScrim").classList.remove("show");
- document.getElementById("aboutDrawer").setAttribute("aria-hidden","true");document.body.style.overflow="";
-}
-function openImagePanel(){
- closeDrawer();closeProjects();closeContact();closeAbout();
- document.getElementById("imagesDrawer").classList.add("show");document.getElementById("imagesScrim").classList.add("show");
- document.getElementById("imagesDrawer").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
-}
-function closeImagePanel(){
- document.getElementById("imagesDrawer").classList.remove("show");document.getElementById("imagesScrim").classList.remove("show");
- document.getElementById("imagesDrawer").setAttribute("aria-hidden","true");document.body.style.overflow="";
+.about-nav-wrap{position:relative;display:inline-flex;align-items:center}
+.about-chevron{font-size:12px;margin-left:4px}
+.about-dropdown{position:absolute;top:calc(100% + 17px);left:50%;transform:translateX(-50%);width:245px;display:none;z-index:80;background:#e9edf1;border:1px solid #d3dbe2;box-shadow:0 10px 26px rgba(20,45,65,.2);padding:7px 0;border-radius:3px}
+.about-dropdown.show{display:block}
+.about-dropdown:before{content:"";position:absolute;top:-8px;left:50%;width:15px;height:15px;background:#e9edf1;border-left:1px solid #d3dbe2;border-top:1px solid #d3dbe2;transform:translateX(-50%) rotate(45deg)}
+.about-dropdown button{position:relative;width:100%;border:0;background:transparent;color:#263746;text-align:left;padding:15px 18px;font-size:13px;font-weight:800;letter-spacing:.45px;cursor:pointer}
+.about-dropdown button:hover{background:#dce8f0;color:#246b9f}
+.about-dropdown button span{float:right;color:#347fb5}
+.about-detail-heading{font-size:25px;color:#303a43;margin:4px 0 14px}
+.about-detail-copy{color:#596671;line-height:1.8;font-size:14px}
+.about-award-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.about-award-card{background:#fff;border:1px solid #dde2e6;border-radius:8px;overflow:hidden}
+.about-award-card img{display:block;width:100%;height:155px;object-fit:contain;background:#f4f7fa;padding:12px}
+.about-award-card div{padding:12px}
+.about-award-card h3{font-size:14px;margin:0 0 7px;color:#303a43}
+.about-award-card p{font-size:12px;line-height:1.6;color:#68737d;margin:0}
+.about-feature-image{display:block;width:100%;height:220px;object-fit:contain;background:#f4f7fa;border:1px solid #e1e7ec;border-radius:9px;padding:12px;margin:0 0 15px}
+@media(max-width:560px){.about-dropdown{top:calc(100% + 12px);left:auto;right:-75px;transform:none;width:min(265px,82vw)}.about-dropdown:before{left:65%}.about-dropdown button{padding:16px 18px;font-size:13px}.about-award-grid{grid-template-columns:1fr 1fr;gap:9px}.about-award-card img{height:120px;padding:8px}.about-award-card div{padding:9px}.about-award-card h3{font-size:12px}.about-award-card p{font-size:11px}.about-feature-image{height:180px}}
+
+
+/* Fix: keep the About menu visible on mobile instead of clipping it in nav */
+.about-nav-wrap{z-index:120;position:relative}
+.about-dropdown{z-index:9999;max-height:70vh;overflow-y:auto}
+@media(max-width:560px){
+  header,.top{overflow:visible}
+  nav{overflow:visible!important;flex-wrap:wrap!important;row-gap:10px}
+  .about-nav-wrap{position:relative;z-index:9999}
+  .about-dropdown{position:absolute;top:calc(100% + 12px);left:0;right:auto;transform:none;width:min(270px,84vw);z-index:99999}
+  .about-dropdown:before{left:24px}
 }
 
-document.getElementById("year").textContent=new Date().getFullYear();
-</script>
-</body></html>
+
+/* Final mobile About menu sizing and placement */
+header,.top,header nav{overflow:visible!important}
+.about-nav-wrap{position:relative!important;z-index:1000!important;overflow:visible!important}
+.about-dropdown{
+  position:absolute!important;
+  top:calc(100% + 9px)!important;
+  left:0!important;
+  right:auto!important;
+  transform:none!important;
+  width:218px!important;
+  max-width:calc(100vw - 28px)!important;
+  box-sizing:border-box!important;
+  padding:5px 0!important;
+  border-radius:8px!important;
+  z-index:10000!important;
+  box-shadow:0 8px 24px rgba(18,42,60,.2)!important;
+}
+.about-dropdown:before{left:24px!important}
+.about-dropdown button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  min-height:43px!important;
+  padding:10px 13px!important;
+  box-sizing:border-box!important;
+  font-size:12px!important;
+  line-height:1.25!important;
+  white-space:normal!important;
+}
+.about-dropdown button span{float:none!important;margin-left:8px!important;flex:none!important}
+@media(max-width:560px){
+  .top{overflow:visible!important}
+  header nav{overflow:visible!important;flex-wrap:wrap!important;gap:12px!important}
+  .about-dropdown{
+    left:0!important;
+    right:auto!important;
+    width:210px!important;
+    max-width:calc(100vw - 24px)!important;
+  }
+  .drawer{width:min(420px,92vw)!important}
+}
+
+
+/* Refined About dropdown: four separate light-blue button cards */
+.about-dropdown{
+  width:252px!important;
+  padding:11px!important;
+  display:none;
+  gap:9px;
+  background:#f7fbff!important;
+  border:1px solid #c9e0f2!important;
+  border-radius:13px!important;
+  box-shadow:0 12px 30px rgba(25,75,110,.18)!important;
+}
+.about-dropdown.show{display:flex!important;flex-direction:column}
+.about-dropdown:before{background:#f7fbff!important;border-color:#c9e0f2!important}
+.about-dropdown button{
+  display:block!important;
+  width:100%!important;
+  min-height:46px!important;
+  padding:12px 15px!important;
+  border:1px solid #c4e0f4!important;
+  border-radius:9px!important;
+  background:linear-gradient(135deg,#e8f5ff,#d9edfc)!important;
+  color:#263746!important;
+  text-align:left!important;
+  font-size:13px!important;
+  font-weight:800!important;
+  letter-spacing:.35px!important;
+  box-shadow:0 2px 5px rgba(37,105,150,.07);
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.about-dropdown button:hover{
+  background:linear-gradient(135deg,#d5ecfc,#c6e4f8)!important;
+  color:#172b3b!important;
+  transform:translateY(-1px);
+  box-shadow:0 5px 11px rgba(37,105,150,.13);
+}
+.about-dropdown button span{display:none!important}
+@media(max-width:560px){
+  .about-dropdown{width:min(252px,calc(100vw - 24px))!important;padding:10px!important;gap:8px!important}
+  .about-dropdown button{min-height:45px!important;padding:12px 14px!important;font-size:13px!important}
+}
+
+/* AS Enterprises logo loading animation */
+#asLoadingScreen{
+  position:fixed;inset:0;z-index:999999;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(247,251,255,.94);
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .18s ease,visibility .18s ease;
+}
+#asLoadingScreen.active{opacity:1;visibility:visible;pointer-events:all}
+#asLoadingScreen .as-loader-card{
+  display:flex;flex-direction:column;align-items:center;gap:13px;
+  padding:22px 27px;border:1px solid #c9e0f2;border-radius:17px;
+  background:#fff;box-shadow:0 12px 35px rgba(20,65,100,.16);
+}
+#asLoadingScreen img{
+  width:88px;height:88px;object-fit:contain;border-radius:50%;
+  animation:asLogoSpin .8s linear infinite;
+}
+#asLoadingScreen span{font-size:12px;font-weight:800;letter-spacing:1.5px;color:#263746}
+@keyframes asLogoSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#asLoadingScreen img{animation-duration:2s}}
+
+
+/* Compact About dropdown: anchored directly below ABOUT */
+.about-dropdown{
+  top:calc(100% + 5px)!important;
+  left:0!important;
+  width:190px!important;
+  max-width:calc(100vw - 24px)!important;
+  padding:7px!important;
+  gap:5px!important;
+  border-radius:8px!important;
+}
+.about-dropdown button{
+  min-height:34px!important;
+  padding:8px 10px!important;
+ 
